@@ -119,7 +119,7 @@ binary_sensor:
     name: "YardGate click"
     id: yardgateClick
     filters:
-      - delayed_on_off: 100ms
+      - delayed_on_off: 10ms
 
   # detect endstop switch for gate closed  
   - platform: gpio
